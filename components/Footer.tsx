@@ -14,7 +14,7 @@ export default function Footer() {
               <span className="font-serif text-base text-[#0F2E1D] group-hover:text-[#123524] transition-colors">Prosaria</span>
             </Link>
             <p className="text-sm leading-relaxed max-w-[30ch] mb-6">
-              Prosaria is a founder-led company building a specialist hobby retail business through operations, selective acquisitions and investment.
+              Prosaria owns and acquires businesses in the UK hobby and collectables industry. Owner of Sultan of Statues.
             </p>
             <div className="space-y-2 text-sm">
               <a href="tel:02030267906" className="flex items-center gap-2 hover:text-[#123524] transition-colors">
@@ -34,6 +34,7 @@ export default function Footer() {
             <p className="eyebrow text-[#E8650D]/70 mb-5">Navigate</p>
             <nav className="flex flex-col gap-3">
               {[
+                {href:'/sell-your-business',label:'Sell your business'},
                 {href:'/about',label:'About'},
                 {href:'/what-we-invest-in',label:'What we invest in'},
                 {href:'/how-we-work',label:'How we work'},
@@ -48,12 +49,16 @@ export default function Footer() {
             <p className="eyebrow text-[#E8650D]/70 mb-5">Get in touch</p>
             <nav className="flex flex-col gap-3">
               {[
+                {href:'/contact?type=owner',label:'Selling a business'},
                 {href:'/contact',label:'Start a conversation'},
-                {href:'/what-we-invest-in',label:'Discuss a business'},
               ].map(({href,label})=>(
                 <Link key={href} href={href} className="text-sm hover:text-[#123524] transition-colors">{label}</Link>
               ))}
             </nav>
+            <div className="mt-8 space-y-2">
+              <p className="eyebrow text-[#E8650D]/70 mb-3">Our businesses</p>
+              <a href="https://www.sultanofstatues.com" target="_blank" rel="noopener noreferrer" className="text-sm hover:text-[#123524] transition-colors block">Sultan of Statues</a>
+            </div>
             <div className="mt-8 space-y-2">
               <p className="eyebrow text-[#E8650D]/70 mb-3">Connect</p>
               <a href="https://www.linkedin.com/in/mrpowell22/" target="_blank" rel="noopener noreferrer" className="text-sm hover:text-[#123524] transition-colors block">Nathan on LinkedIn</a>

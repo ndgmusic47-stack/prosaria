@@ -81,7 +81,7 @@ function ContactPageInner() {
             Start a conversation.
           </h1>
           <p className="text-body-lg text-[#4A574C] max-w-[48ch]">
-            We are interested in hearing from hobby retail owners, suppliers and distributors, capital partners and professional contacts who work with businesses like ours.
+            We are interested in hearing from owners selling a hobby or collectables business in the UK, suppliers and distributors to this market, capital partners and professional contacts.
           </p>
         </div>
       </section>

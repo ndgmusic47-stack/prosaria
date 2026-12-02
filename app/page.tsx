@@ -25,10 +25,10 @@ const lines = [
     img: '/shop-counter.jpg',
     imgAlt: 'Shelves of model kits, trading card boxes and a miniatures cabinet behind an independent hobby shop counter',
     title: 'Invest',
-    body: 'We acquire and invest in established specialist hobby retailers: trading cards, anime figures, Gundam and Gunpla, collectibles, accessories and the games that sit alongside them.',
+    body: 'We buy established businesses across hobby and collectables: trading card shops, statue and figure dealers, model kit retailers, miniatures stores, comics and memorabilia, online or on a high street.',
     href: '/what-we-invest-in',
-    magnet: '/contact',
-    magnetLabel: 'Discuss a business',
+    magnet: '/sell-your-business',
+    magnetLabel: 'Sell your business',
   },
   {
     num: '02',
@@ -108,19 +108,19 @@ export default function HomePage() {
             animationDelay:'0.35s',
             animationFillMode:'forwards',
           }}>
-            Prosaria builds and operates specialist hobby retail businesses, combining community knowledge with disciplined buying, stock control and ecommerce.
+            Prosaria owns and acquires businesses across the hobby and collectables industry in the UK. We run what we buy, and we are looking for the next one.
           </p>
           <div className="flex flex-wrap gap-4 justify-center opacity-0 animate-fade-up"
             style={{animationDelay:'0.5s',animationFillMode:'forwards'}}>
-            <Link href="/contact" className="btn-primary">Discuss a business</Link>
+            <Link href="/sell-your-business" className="btn-primary">Sell your business</Link>
             <Link href="/how-we-work" className="btn-outline">How we work</Link>
           </div>
 
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mt-12 sm:mt-20 pt-10 border-t border-[#0F2E1D]/15">
             {[
-              { v:'Hobby Retail',  l:'Cards, figures, Gunpla, collectibles' },
-              { v:'Operators',     l:'We run the business ourselves' },
-              { v:'Disciplined',   l:'Buying, margin and stock turn' },
+              { v:'Collectables',  l:'Cards, statues, figures, kits, comics' },
+              { v:'Acquisitive',   l:'Actively buying in the UK' },
+              { v:'Operators',     l:'We run what we buy' },
               { v:'Long Term',     l:'Built to trade, not to flip' },
             ].map((s, i) => (
               <div key={s.l} className="opacity-0 animate-fade-up"
@@ -164,10 +164,10 @@ export default function HomePage() {
           <div className="max-w-[60ch] mb-10 reveal">
             <p className="eyebrow mb-4">The market</p>
             <h2 className="font-serif text-display-lg text-[#0F2E1D] mb-5">
-              Specialist hobby retail.
+              Hobby and collectables.
             </h2>
             <p className="text-body-md text-[#4A574C]">
-              Trading cards, anime figures, Gundam and Gunpla kits, collectibles, accessories and the games that sit alongside them. Sold in shops, online and at events, to customers who know exactly what they are looking at.
+              Trading cards, resin statues and anime figures, Gundam and Gunpla kits, miniatures, comics and memorabilia. Sold in shops, online and at events, to customers who know exactly what they are looking at.
             </p>
           </div>
           {/* Container is narrower than the source, so object-cover crops the
@@ -240,10 +240,10 @@ export default function HomePage() {
           <div className="mb-12 reveal">
             <p className="eyebrow mb-4">What we look for</p>
             <h2 className="font-serif text-display-lg text-[#0F2E1D] max-w-[26ch] mb-6">
-              One market. Disciplined on fundamentals.
+              One industry. Disciplined on fundamentals.
             </h2>
-            <p className="text-body-md text-[#4A574C] max-w-[54ch]">
-              We look at specialist hobby retail and the businesses that supply or support it. Within that market, the fundamentals matter more than the category.
+            <p className="text-body-md text-[#4A574C] max-w-[56ch]">
+              We stay inside hobby and collectables and the businesses that supply it. Within that industry we are deliberately broad: the fundamentals matter more than the category.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-4">
@@ -257,24 +257,62 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* RETAIL BRAND */}
+      {/* PORTFOLIO */}
       <section className="marble-bg py-32">
-        <div className="max-w-site mx-auto px-6 lg:px-10 max-w-[70ch]">
-          <p className="eyebrow mb-4 reveal">Our retail brand</p>
-          <h2 className="font-serif text-display-lg text-[#0F2E1D] mb-8 max-w-[24ch] reveal">
-            Mum Where&rsquo;s My Cards.
-          </h2>
-          <div className="space-y-5 reveal reveal-delay-1">
-            <p className="text-body-md text-[#3C4A40]">
-              Prosaria is the corporate side of the business. It owns and operates, allocates capital and handles acquisitions.
-            </p>
-            <p className="text-body-md text-[#3C4A40]">
-              Mum Where&rsquo;s My Cards is the brand customers buy from: trading cards, anime figures, Gundam and Gunpla kits, collectibles, accessories and related board games.
-            </p>
-            <p className="text-body-md text-[#3C4A40]">
-              The brand is building out its retail range and supply channels, selling through ecommerce and marketplaces, with shows and events alongside.
+        <div className="max-w-site mx-auto px-6 lg:px-10">
+          <div className="mb-12 reveal">
+            <p className="eyebrow mb-4">The portfolio</p>
+            <h2 className="font-serif text-display-lg text-[#0F2E1D] max-w-[26ch] mb-5">
+              One business so far. More to come.
+            </h2>
+            <p className="text-body-md text-[#4A574C] max-w-[58ch]">
+              We own what we talk about. Everything below is a business Prosaria runs, not a client, a mandate or a deal we are working on.
             </p>
           </div>
+
+          <div className="bg-white rounded-2xl border border-[#123524]/12 overflow-hidden reveal reveal-delay-1">
+            <div className="grid grid-cols-1 lg:grid-cols-5">
+              <div className="lg:col-span-2 relative min-h-[260px]">
+                <Image
+                  src="/model-kit.jpg"
+                  alt="A collectible model being assembled at a workbench, representing the specialist collectables market"
+                  fill
+                  sizes="(max-width:1024px) 100vw, 400px"
+                  className="object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div className="lg:col-span-3 p-8 lg:p-12">
+                <div className="flex flex-wrap items-center gap-3 mb-5">
+                  <span className="text-label uppercase tracking-widest px-3 py-1 rounded-full"
+                    style={{background:'#E8650D',color:'#FBF8F2'}}>Owned and operated</span>
+                  <span className="text-label text-[#4A574C]">Since 2026</span>
+                </div>
+                <h3 className="font-serif text-display-md text-[#0F2E1D] mb-4">
+                  Sultan of Statues
+                </h3>
+                <div className="space-y-4 mb-7">
+                  <p className="text-body-md text-[#4A574C]">
+                    A UK dealer in pre-owned collectible resin and polystone statues. We buy from collectors, hold the stock ourselves, photograph the actual pieces and deliver them personally, with free London collection and a handover guarantee.
+                  </p>
+                  <p className="text-body-md text-[#4A574C]">
+                    It is a high-value, high-trust corner of the collectables market, and running it is where our understanding of stock, margin and collector demand actually comes from.
+                  </p>
+                </div>
+                <a href="https://www.sultanofstatues.com" target="_blank" rel="noopener"
+                  className="btn-outline-dark inline-block">
+                  Visit Sultan of Statues
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <p className="text-body-sm text-[#4A574C] mt-8 max-w-[58ch] reveal reveal-delay-2">
+            We are actively looking for the next one. If you own a hobby or collectables business in the UK,{' '}
+            <Link href="/sell-your-business" className="underline decoration-[#E8650D] decoration-2 underline-offset-4 hover:text-[#123524]">
+              here is what selling to us looks like
+            </Link>.
+          </p>
         </div>
       </section>
 
@@ -347,10 +385,10 @@ export default function HomePage() {
         <div className="relative max-w-site mx-auto px-6 lg:px-10 flex flex-col lg:flex-row justify-between items-center gap-10">
           <div className="reveal">
             <h2 className="font-serif text-display-md text-[#0F2E1D] max-w-[28ch] mb-3">
-              Have a business worth discussing?
+              Selling a collectables business in the UK?
             </h2>
             <p className="text-body-md text-[#3C4A40] max-w-[48ch] mb-4">
-              Whether you are thinking about selling, winding down or handing over a hobby retail business, or you supply this market and want to talk, speak with us directly.
+              Trading cards, statues, figures, model kits, miniatures, comics or memorabilia. Shop, online or both. If you are thinking about selling, stepping back or winding down, speak with us directly.
             </p>
             <p className="text-body-md text-[#4A574C]">
               <a href="tel:02030267906" className="hover:text-[#123524] transition-colors">020 3026 7906</a>
@@ -359,7 +397,8 @@ export default function HomePage() {
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 reveal reveal-delay-1 flex-shrink-0">
-            <Link href="/contact" className="btn-primary">Start a conversation</Link>
+            <Link href="/sell-your-business" className="btn-primary">Sell your business</Link>
+            <Link href="/contact" className="btn-outline-dark">Start a conversation</Link>
           </div>
         </div>
       </section>

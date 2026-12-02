@@ -47,10 +47,10 @@ export default function AboutPage() {
         <div className="relative max-w-site mx-auto px-6 lg:px-10">
           <p className="eyebrow mb-6">About Prosaria</p>
           <h1 className="font-serif text-display-xl text-[#0F2E1D] max-w-[20ch] leading-tight mb-6">
-            Building a retail business.
+            Buying and building in one industry.
           </h1>
-          <p className="text-body-lg text-[#3C4A40] max-w-[54ch]">
-            Prosaria was founded to own, operate and grow specialist hobby retail: trading cards, anime figures, Gundam and Gunpla, collectibles and the games and accessories around them.
+          <p className="text-body-lg text-[#3C4A40] max-w-[56ch]">
+            Prosaria owns and acquires businesses across UK hobby and collectables: trading cards, resin statues and anime figures, model kits, miniatures, comics and memorabilia. We own one so far and we are looking for the next.
           </p>
         </div>
       </section>
@@ -69,7 +69,7 @@ export default function AboutPage() {
                 <p className="text-label mt-1" style={{color:'#123524'}}>Founder, Prosaria</p>
               </div>
               <div className="mt-5 flex flex-wrap gap-3 justify-center">
-                {['Sourcing & Buying','Acquisitions','Retail Operations'].map(t=>(
+                {['Acquisitions','Sourcing & Buying','Operations'].map(t=>(
                   <span key={t} className="text-label text-[#123524] border border-[#D8CFC0] bg-[#EFF4EF] px-3 py-1.5">{t}</span>
                 ))}
               </div>
@@ -81,10 +81,10 @@ export default function AboutPage() {
                 <h2 className="font-serif text-display-md mb-6" style={{color:'#0F2E1D'}}>Nathan Powell</h2>
                 <div className="space-y-4">
                   <p className="text-body-md" style={{color:'#3C4A40'}}>
-                    Nathan founded Prosaria to build a specialist hobby retail business through trading, selective acquisitions and investment.
+                    Nathan founded Prosaria to buy and build businesses in the industry he collects in himself. Cards, statues, figures, kits: this is the hobby he would be spending his weekends on whether or not it was the business.
                   </p>
                   <p className="text-body-md" style={{color:'#3C4A40'}}>
-                    He leads sourcing and buying, supplier development, acquisitions, capital allocation and the day-to-day running of the business.
+                    That is the whole reason Prosaria is in this sector and not another one. He leads sourcing and buying, supplier development, acquisitions, capital allocation and the day-to-day running of the business.
                   </p>
                   <p className="text-body-md" style={{color:'#3C4A40'}}>
                     When you contact Prosaria, you deal with Nathan directly.
@@ -105,13 +105,13 @@ export default function AboutPage() {
               </div>
 
               <div className="reveal reveal-delay-2">
-                <p className="eyebrow mb-4" style={{color:'#123524'}}>Prosaria and Mum Where&rsquo;s My Cards</p>
+                <p className="eyebrow mb-4" style={{color:'#123524'}}>What we own</p>
                 <div className="space-y-4">
                   <p className="text-body-md" style={{color:'#3C4A40'}}>
-                    Prosaria is the corporate side: ownership, acquisitions and capital allocation. Mum Where&rsquo;s My Cards is the retail brand customers buy from.
+                    Prosaria owns and operates <a href="https://www.sultanofstatues.com" target="_blank" rel="noopener" className="underline decoration-[#E8650D] decoration-2 underline-offset-4">Sultan of Statues</a>, a UK dealer in pre-owned collectible resin and polystone statues. It is the first business in the portfolio and it trades today.
                   </p>
                   <p className="text-body-md" style={{color:'#3C4A40'}}>
-                    The brand is building out its range and supply channels, selling through ecommerce and marketplaces, with shows and events alongside.
+                    Prosaria is the corporate side: ownership, acquisitions and capital allocation. We are actively looking for the next business to buy, anywhere in UK hobby and collectables.
                   </p>
                 </div>
               </div>

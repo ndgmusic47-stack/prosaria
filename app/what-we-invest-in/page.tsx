@@ -21,8 +21,8 @@ function useReveal() {
 const areas = [
   {
     num: '01',
-    title: 'Specialist hobby retailers',
-    body: 'Established shops and online retailers selling trading cards, anime figures, Gundam and Gunpla kits, collectibles, accessories and related board games. Physical stores, ecommerce, marketplace sellers or a mix of all three.',
+    title: 'Hobby and collectables businesses',
+    body: 'Trading card shops, resin statue and anime figure dealers, model kit and Gunpla retailers, miniatures and wargaming stores, comic and memorabilia businesses. Physical stores, ecommerce, marketplace sellers or a mix of all three.',
   },
   {
     num: '02',
@@ -59,10 +59,10 @@ export default function WhatWeInvestInPage() {
         <div className="max-w-site mx-auto px-6 lg:px-10">
           <p className="eyebrow mb-6">Investment criteria</p>
           <h1 className="font-serif text-display-xl text-[#0F2E1D] max-w-[18ch] leading-tight mb-6">
-            What we invest in
+            What we buy
           </h1>
-          <p className="text-body-lg text-[#3C4A40] max-w-[54ch]">
-            We look at established specialist hobby retailers and the businesses that supply or support them. We are interested where there is something worth preserving and a clear opportunity to improve how the business trades.
+          <p className="text-body-lg text-[#3C4A40] max-w-[56ch]">
+            We buy established businesses across UK hobby and collectables, and the businesses that supply them. We are interested where there is something worth preserving and a clear opportunity to improve how the business trades.
           </p>
         </div>
       </section>

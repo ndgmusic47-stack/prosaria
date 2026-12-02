@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'What We Invest In',
-  description: 'Prosaria acquires established specialist hobby retailers: trading cards, anime figures, Gunpla, collectibles and related games. Succession, customer communities and ecommerce expansion.',
+  title: 'What We Buy',
+  description: 'Prosaria buys trading card shops, statue and figure dealers, model kit retailers, miniatures and wargaming stores, comic and memorabilia businesses and collectables websites across the UK.',
   alternates: { canonical: '/what-we-invest-in' },
 }
 
