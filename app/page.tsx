@@ -4,6 +4,7 @@ import { useEffect } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import HeroVideo from '@/components/HeroVideo'
+import { sultanShowcase } from '@/lib/sultanShowcase'
 
 function useReveal() {
   useEffect(() => {
@@ -274,8 +275,8 @@ export default function HomePage() {
             <div className="grid grid-cols-1 lg:grid-cols-5">
               <div className="lg:col-span-2 relative min-h-[260px]">
                 <Image
-                  src="/model-kit.jpg"
-                  alt="A collectible model being assembled at a workbench, representing the specialist collectables market"
+                  src={sultanShowcase[0].src}
+                  alt={sultanShowcase[0].alt}
                   fill
                   sizes="(max-width:1024px) 100vw, 400px"
                   className="object-cover"
@@ -299,6 +300,33 @@ export default function HomePage() {
                     It is a high-value, high-trust corner of the collectables market, and running it is where our understanding of stock, margin and collector demand actually comes from.
                   </p>
                 </div>
+                {/* Small showcase: live product photography from the store. */}
+                <div className="mb-7">
+                  <p className="text-label uppercase tracking-widest text-[#4A574C] mb-3">From the collection</p>
+                  <div className="grid grid-cols-3 gap-3">
+                    {sultanShowcase.map((piece) => (
+                      <a key={piece.title}
+                        href="https://www.sultanofstatues.com"
+                        target="_blank" rel="noopener"
+                        className="group block">
+                        <div className="relative w-full overflow-hidden rounded-lg border border-[#123524]/10 bg-[#F7F3EC]"
+                          style={{aspectRatio:'1 / 1'}}>
+                          <Image
+                            src={piece.src}
+                            alt={piece.alt}
+                            fill
+                            sizes="(max-width:1024px) 30vw, 150px"
+                            className="object-cover group-hover:scale-[1.04] transition-transform duration-500"
+                            loading="lazy"
+                          />
+                        </div>
+                        <p className="text-[0.7rem] leading-tight mt-2 text-[#0F2E1D] font-medium">{piece.title}</p>
+                        <p className="text-[0.65rem] leading-tight text-[#4A574C]">{piece.studio}</p>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+
                 <a href="https://www.sultanofstatues.com" target="_blank" rel="noopener"
                   className="btn-outline-dark inline-block">
                   Visit Sultan of Statues
